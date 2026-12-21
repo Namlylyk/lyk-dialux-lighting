@@ -1,0 +1,143 @@
+{
+ "schema": "lyk-dialux-project/1",
+ "project": {
+  "name": "Ten du an khong dau",
+  "name_vn": "Tên dự án",
+  "date": "2026-01-01",
+  "planner": "LYK",
+  "description": "Phuong an y tuong",
+  "cct_k": 3000
+ },
+ "source": {
+  "drawings": [
+   "mat-bang-den.pdf"
+  ],
+  "renders": [
+   "noi-that-3d.jpg"
+  ],
+  "scale_note": "Ghi cách đọc tỉ lệ",
+  "confirmed_by_sales": false
+ },
+ "origin": "Góc dưới bên trái tường ngoài; X sang phải, Y lên trên; đơn vị mét",
+ "defaults": {
+  "height": 2.7,
+  "reflectance": {
+   "ceiling": 0.7,
+   "wall": 0.5,
+   "floor": 0.2
+  },
+  "mf": 0.8
+ },
+ "luminaire_types": {
+  "DL700": {
+   "brand": "ERCO",
+   "name": "Downlight am tran",
+   "article": "",
+   "flux_lm": 700,
+   "power_w": 8,
+   "cct_k": 3000,
+   "ip": "IP20",
+   "mounting": "recessed",
+   "general": true,
+   "box_m": [
+    0.12,
+    0.12,
+    0.08
+   ],
+   "shape": 1,
+   "photometry_file": "",
+   "note": ""
+  }
+ },
+ "rooms": [
+  {
+   "id": "R1",
+   "name": "Phong ngu",
+   "name_vn": "Phòng ngủ",
+   "use": "bedroom",
+   "polygon": [
+    [
+     0,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     3.5
+    ],
+    [
+     0,
+     3.5
+    ]
+   ],
+   "height": 2.7,
+   "workplane_m": 0.75,
+   "target_lx": 100,
+   "luminaires": [
+    {
+     "code": "N1",
+     "type": "DL700",
+     "x": 1.33,
+     "y": 1.17,
+     "z": 2.7,
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "code": "N2",
+     "type": "DL700",
+     "x": 2.67,
+     "y": 1.17,
+     "z": 2.7,
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "code": "N3",
+     "type": "DL700",
+     "x": 1.33,
+     "y": 2.33,
+     "z": 2.7,
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "code": "N4",
+     "type": "DL700",
+     "x": 2.67,
+     "y": 2.33,
+     "z": 2.7,
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "furniture": [
+    {
+     "name": "Giuong",
+     "x0": 1.0,
+     "y0": 0.1,
+     "x1": 2.8,
+     "y1": 2.1,
+     "h": 0.55
+    }
+   ]
+  }
+ ],
+ "linear": [],
+ "notes": []
+}

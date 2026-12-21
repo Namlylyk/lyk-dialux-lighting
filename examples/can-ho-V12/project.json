@@ -1,0 +1,1181 @@
+{
+ "schema": "lyk-dialux-project/1",
+ "project": {
+  "name": "Can ho mau V12",
+  "name_vn": "Căn hộ mẫu V12 (ví dụ thử nghiệm)",
+  "date": "2026-12-20",
+  "planner": "LYK",
+  "description": "Phuong an y tuong, khong dung thi cong",
+  "cct_k": 3000
+ },
+ "source": {
+  "drawings": [
+   "mat-bang-den-tran-can-ho.png (ảnh mặt bằng đèn trần, không có kích thước)"
+  ],
+  "renders": [
+   "ảnh top-view nội thất"
+  ],
+  "scale_note": "Đọc từ ảnh: 95,4 px/m theo kích thước phủ bì 9,61 x 10,12 m",
+  "confirmed_by_sales": false
+ },
+ "origin": "Góc dưới bên trái tường ngoài; X sang phải, Y lên trên; đơn vị mét",
+ "defaults": {
+  "height": 2.65,
+  "reflectance": {
+   "ceiling": 0.7,
+   "wall": 0.5,
+   "floor": 0.2
+  },
+  "mf": 0.8
+ },
+ "luminaire_types": {
+  "DL1149": {
+   "brand": "ERCO",
+   "name": "Skim size 3 extra wide flood 3000K Ra97",
+   "article": "ERCO 65364.000",
+   "flux_lm": 996,
+   "power_w": 12.3,
+   "cct_k": 3000,
+   "ip": "IP20",
+   "mounting": "recessed",
+   "general": true,
+   "box_m": [
+    0.118,
+    0.118,
+    0.075
+   ],
+   "shape": 1,
+   "photometry_file": ""
+  },
+  "DL1618": {
+   "brand": "ERCO",
+   "name": "Skim size 5 extra wide flood 3000K Ra97",
+   "article": "ERCO 65383.000",
+   "flux_lm": 1623,
+   "power_w": 18.1,
+   "cct_k": 3000,
+   "ip": "IP20",
+   "mounting": "recessed",
+   "general": true,
+   "box_m": [
+    0.118,
+    0.118,
+    0.075
+   ],
+   "shape": 1,
+   "photometry_file": ""
+  },
+  "DL723": {
+   "brand": "ERCO",
+   "name": "Skim size 3 3000K 723lm",
+   "article": "ERCO 65362.000",
+   "flux_lm": 723,
+   "power_w": 10.0,
+   "cct_k": 3000,
+   "ip": "IP20",
+   "mounting": "recessed",
+   "general": true,
+   "box_m": [
+    0.118,
+    0.118,
+    0.075
+   ],
+   "shape": 1,
+   "photometry_file": ""
+  },
+  "WET1200": {
+   "brand": "ERCO",
+   "name": "Iku IP65 recessed size 3 wide flood 3000K Ra92",
+   "article": "ERCO B0000012",
+   "flux_lm": 1137,
+   "power_w": 9.0,
+   "cct_k": 3000,
+   "ip": "IP65",
+   "mounting": "recessed",
+   "general": true,
+   "box_m": [
+    0.146,
+    0.146,
+    0.09
+   ],
+   "shape": 1,
+   "photometry_file": ""
+  },
+  "SINK900": {
+   "brand": "ERCO",
+   "name": "Iku IP65 recessed size 3 extra wide flood 3000K Ra92",
+   "article": "ERCO B0000016",
+   "flux_lm": 922,
+   "power_w": 9.0,
+   "cct_k": 3000,
+   "ip": "IP65",
+   "mounting": "recessed",
+   "general": false,
+   "box_m": [
+    0.146,
+    0.146,
+    0.09
+   ],
+   "shape": 1,
+   "photometry_file": ""
+  },
+  "SPOT800": {
+   "brand": "ERCO",
+   "name": "Quintessence spotlight narrow spot 3000K Ra92",
+   "article": "ERCO 42035.000",
+   "flux_lm": 666,
+   "power_w": 8.1,
+   "cct_k": 3000,
+   "ip": "IP20",
+   "mounting": "recessed",
+   "general": false,
+   "box_m": [
+    0.177,
+    0.177,
+    0.12
+   ],
+   "shape": 1,
+   "photometry_file": ""
+  },
+  "PEND_PH5": {
+   "brand": "Louis Poulsen",
+   "name": "PH 5-4 1/2 E27 LED 21W 2700K",
+   "article": "Louis Poulsen 5741085868",
+   "flux_lm": 2500,
+   "power_w": 21.0,
+   "cct_k": 2700,
+   "ip": "IP20",
+   "mounting": "pendant",
+   "general": false,
+   "box_m": [
+    0.466,
+    0.466,
+    0.318
+   ],
+   "shape": 1,
+   "photometry_file": "",
+   "note": "2500 lm là quang thông bóng E27 trong file DIALux"
+  },
+  "O1_BEGA": {
+   "brand": "ERCO",
+   "name": "Iku IP65 (thay BEGA 33 233 K3)",
+   "article": "ERCO B0000012",
+   "flux_lm": 1137,
+   "power_w": 9.0,
+   "cct_k": 3000,
+   "ip": "IP65",
+   "mounting": "recessed",
+   "general": true,
+   "box_m": [
+    0.24,
+    0.26,
+    0.09
+   ],
+   "shape": 0,
+   "photometry_file": "",
+   "note": "BEGA không tải được file quang học; người dùng chọn chạy bằng ERCO Iku IP65"
+  },
+  "B_BEGA": {
+   "brand": "ERCO",
+   "name": "Iku IP65 (thay BEGA 24 218 K3)",
+   "article": "ERCO B0000012",
+   "flux_lm": 1137,
+   "power_w": 9.0,
+   "cct_k": 3000,
+   "ip": "IP65",
+   "mounting": "wall",
+   "general": false,
+   "box_m": [
+    0.1,
+    0.1,
+    0.2
+   ],
+   "shape": 0,
+   "photometry_file": "",
+   "note": "như O1"
+  }
+ },
+ "rooms": [
+  {
+   "id": "R1",
+   "name": "San phoi",
+   "name_vn": "Sân phơi",
+   "use": "outdoor_service",
+   "polygon": [
+    [
+     0.07,
+     7.74
+    ],
+    [
+     1.7,
+     7.74
+    ],
+    [
+     1.7,
+     10.04
+    ],
+    [
+     0.07,
+     10.04
+    ]
+   ],
+   "height": 2.65,
+   "reflectance": {
+    "ceiling": 0.7,
+    "wall": 0.5,
+    "floor": 0.2
+   },
+   "workplane_m": 0.0,
+   "target_lx": 75,
+   "mf": 0.7,
+   "luminaires": [
+    {
+     "code": "U1",
+     "type": "WET1200",
+     "x": 0.75,
+     "y": 8.79,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "furniture": [
+    {
+     "name": "May giat",
+     "x0": 0.9,
+     "y0": 7.86,
+     "x1": 1.5,
+     "y1": 8.46,
+     "h": 0.85
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "name": "Bep + loi vao",
+   "name_vn": "Bếp + lối vào",
+   "use": "kitchen",
+   "polygon": [
+    [
+     1.7,
+     7.74
+    ],
+    [
+     7.73,
+     7.74
+    ],
+    [
+     7.73,
+     10.04
+    ],
+    [
+     1.7,
+     10.04
+    ]
+   ],
+   "height": 2.65,
+   "reflectance": {
+    "ceiling": 0.7,
+    "wall": 0.5,
+    "floor": 0.2
+   },
+   "workplane_m": 0.85,
+   "target_lx": 200,
+   "mf": 0.8,
+   "luminaires": [
+    {
+     "code": "E1",
+     "type": "DL1618",
+     "x": 5.86,
+     "y": 9.5,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "code": "E2",
+     "type": "DL1618",
+     "x": 5.86,
+     "y": 8.04,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "code": "K1",
+     "type": "DL1618",
+     "x": 2.74,
+     "y": 8.99,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "code": "K2",
+     "type": "DL1618",
+     "x": 4.18,
+     "y": 8.99,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "furniture": [
+    {
+     "name": "Tu bep duoi tuong tren",
+     "x0": 1.75,
+     "y0": 9.42,
+     "x1": 5.04,
+     "y1": 10.02,
+     "h": 0.9
+    },
+    {
+     "name": "Tu lanh",
+     "x0": 1.75,
+     "y0": 7.8,
+     "x1": 2.65,
+     "y1": 8.45,
+     "h": 1.8
+    },
+    {
+     "name": "Quay bar dai",
+     "x0": 2.73,
+     "y0": 7.83,
+     "x1": 5.1,
+     "y1": 8.41,
+     "h": 0.9
+    }
+   ]
+  },
+  {
+   "id": "R3",
+   "name": "WC1",
+   "name_vn": "WC1",
+   "use": "bathroom",
+   "polygon": [
+    [
+     0.07,
+     5.9
+    ],
+    [
+     3.27,
+     5.9
+    ],
+    [
+     3.27,
+     7.68
+    ],
+    [
+     0.07,
+     7.68
+    ]
+   ],
+   "height": 2.65,
+   "reflectance": {
+    "ceiling": 0.7,
+    "wall": 0.5,
+    "floor": 0.2
+   },
+   "workplane_m": 0.0,
+   "target_lx": 200,
+   "mf": 0.8,
+   "luminaires": [
+    {
+     "code": "W1",
+     "type": "SINK900",
+     "x": 1.84,
+     "y": 7.21,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "code": "W2",
+     "type": "WET1200",
+     "x": 0.71,
+     "y": 6.54,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "code": "W5",
+     "type": "WET1200",
+     "x": 2.55,
+     "y": 6.29,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "furniture": [
+    {
+     "name": "WC1 khay tam dung",
+     "x0": 0.12,
+     "y0": 5.98,
+     "x1": 1.21,
+     "y1": 7.07,
+     "h": 0.05
+    },
+    {
+     "name": "WC1 lavabo",
+     "x0": 1.43,
+     "y0": 7.14,
+     "x1": 2.17,
+     "y1": 7.62,
+     "h": 0.85
+    },
+    {
+     "name": "WC1 bon cau",
+     "x0": 2.53,
+     "y0": 6.86,
+     "x1": 2.93,
+     "y1": 7.53,
+     "h": 0.75
+    }
+   ]
+  },
+  {
+   "id": "R4",
+   "name": "Khach + an",
+   "name_vn": "Phòng khách + bàn ăn",
+   "use": "living_dining",
+   "polygon": [
+    [
+     3.32,
+     1.39
+    ],
+    [
+     6.62,
+     1.39
+    ],
+    [
+     6.62,
+     7.74
+    ],
+    [
+     3.32,
+     7.74
+    ]
+   ],
+   "height": 2.65,
+   "reflectance": {
+    "ceiling": 0.7,
+    "wall": 0.5,
+    "floor": 0.2
+   },
+   "workplane_m": 0.75,
+   "target_lx": 150,
+   "mf": 0.8,
+   "luminaires": [
+    {
+     "code": "E3",
+     "type": "DL1149",
+     "x": 5.86,
+     "y": 6.16,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "code": "P1",
+     "type": "PEND_PH5",
+     "x": 4.11,
+     "y": 6.58,
+     "z": 1.45,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "code": "L4",
+     "type": "DL1149",
+     "x": 4.37,
+     "y": 5.34,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "code": "L1",
+     "type": "SPOT800",
+     "x": 5.82,
+     "y": 4.71,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "code": "L5",
+     "type": "DL1149",
+     "x": 5.63,
+     "y": 3.67,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "code": "L2",
+     "type": "SPOT800",
+     "x": 4.81,
+     "y": 3.17,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "code": "L3",
+     "type": "DL1149",
+     "x": 5.7,
+     "y": 2.2,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "furniture": [
+    {
+     "name": "Ban an",
+     "x0": 3.41,
+     "y0": 6.26,
+     "x1": 4.82,
+     "y1": 7.09,
+     "h": 0.75
+    },
+    {
+     "name": "Ghe an 1",
+     "x0": 3.51,
+     "y0": 7.12,
+     "x1": 3.96,
+     "y1": 7.56,
+     "h": 0.45
+    },
+    {
+     "name": "Ghe an 2",
+     "x0": 4.26,
+     "y0": 7.12,
+     "x1": 4.71,
+     "y1": 7.56,
+     "h": 0.45
+    },
+    {
+     "name": "Ghe an 3",
+     "x0": 3.51,
+     "y0": 5.79,
+     "x1": 3.96,
+     "y1": 6.23,
+     "h": 0.45
+    },
+    {
+     "name": "Ghe an 4",
+     "x0": 4.26,
+     "y0": 5.79,
+     "x1": 4.71,
+     "y1": 6.23,
+     "h": 0.45
+    },
+    {
+     "name": "Sofa",
+     "x0": 3.35,
+     "y0": 2.21,
+     "x1": 4.28,
+     "y1": 4.39,
+     "h": 0.75
+    },
+    {
+     "name": "Ban tra tron",
+     "x0": 4.49,
+     "y0": 2.86,
+     "x1": 5.27,
+     "y1": 3.64,
+     "h": 0.4
+    },
+    {
+     "name": "Ke TV phong khach",
+     "x0": 6.17,
+     "y0": 2.43,
+     "x1": 6.57,
+     "y1": 4.15,
+     "h": 0.5
+    },
+    {
+     "name": "Chau cay phong khach",
+     "x0": 5.88,
+     "y0": 4.84,
+     "x1": 6.38,
+     "y1": 5.34,
+     "h": 0.8
+    }
+   ]
+  },
+  {
+   "id": "R5",
+   "name": "WC2",
+   "name_vn": "WC2",
+   "use": "bathroom",
+   "polygon": [
+    [
+     7.78,
+     6.56
+    ],
+    [
+     9.56,
+     6.56
+    ],
+    [
+     9.56,
+     9.5
+    ],
+    [
+     7.78,
+     9.5
+    ]
+   ],
+   "height": 2.65,
+   "reflectance": {
+    "ceiling": 0.7,
+    "wall": 0.5,
+    "floor": 0.2
+   },
+   "workplane_m": 0.0,
+   "target_lx": 200,
+   "mf": 0.8,
+   "luminaires": [
+    {
+     "code": "W4",
+     "type": "WET1200",
+     "x": 8.62,
+     "y": 8.87,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "code": "W6",
+     "type": "WET1200",
+     "x": 8.25,
+     "y": 7.54,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "code": "W3",
+     "type": "SINK900",
+     "x": 9.13,
+     "y": 7.06,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "furniture": [
+    {
+     "name": "WC2 khay tam dung",
+     "x0": 7.9,
+     "y0": 8.44,
+     "x1": 9.06,
+     "y1": 9.4,
+     "h": 0.05
+    },
+    {
+     "name": "WC2 bon cau",
+     "x0": 8.7,
+     "y0": 7.74,
+     "x1": 9.36,
+     "y1": 8.14,
+     "h": 0.75
+    },
+    {
+     "name": "WC2 lavabo",
+     "x0": 8.82,
+     "y0": 6.85,
+     "x1": 9.54,
+     "y1": 7.34,
+     "h": 0.85
+    }
+   ]
+  },
+  {
+   "id": "R6",
+   "name": "Ngu 2",
+   "name_vn": "Phòng ngủ 2",
+   "use": "bedroom",
+   "polygon": [
+    [
+     6.68,
+     1.39
+    ],
+    [
+     9.56,
+     1.39
+    ],
+    [
+     9.56,
+     6.53
+    ],
+    [
+     6.68,
+     6.53
+    ]
+   ],
+   "height": 2.65,
+   "reflectance": {
+    "ceiling": 0.7,
+    "wall": 0.5,
+    "floor": 0.2
+   },
+   "workplane_m": 0.75,
+   "target_lx": 100,
+   "mf": 0.8,
+   "luminaires": [
+    {
+     "code": "N1",
+     "type": "DL723",
+     "x": 8.26,
+     "y": 5.72,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "code": "N2",
+     "type": "DL723",
+     "x": 7.34,
+     "y": 4.76,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "code": "N4",
+     "type": "DL723",
+     "x": 8.39,
+     "y": 4.17,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "code": "N3",
+     "type": "SPOT800",
+     "x": 7.42,
+     "y": 3.0,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "code": "N5",
+     "type": "DL723",
+     "x": 8.39,
+     "y": 1.87,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "furniture": [
+    {
+     "name": "Ngu2 tu ao",
+     "x0": 8.92,
+     "y0": 5.13,
+     "x1": 9.52,
+     "y1": 6.51,
+     "h": 2.2
+    },
+    {
+     "name": "Ngu2 giuong doi",
+     "x0": 7.42,
+     "y0": 2.24,
+     "x1": 9.54,
+     "y1": 3.93,
+     "h": 0.55
+    },
+    {
+     "name": "Ngu2 tab dau giuong 1",
+     "x0": 9.04,
+     "y0": 3.96,
+     "x1": 9.46,
+     "y1": 4.36,
+     "h": 0.5
+    },
+    {
+     "name": "Ngu2 tab dau giuong 2",
+     "x0": 9.04,
+     "y0": 1.81,
+     "x1": 9.46,
+     "y1": 2.21,
+     "h": 0.5
+    },
+    {
+     "name": "Ngu2 ke TV",
+     "x0": 6.77,
+     "y0": 2.48,
+     "x1": 7.11,
+     "y1": 3.89,
+     "h": 0.5
+    }
+   ]
+  },
+  {
+   "id": "R7",
+   "name": "Ngu chinh",
+   "name_vn": "Phòng ngủ chính",
+   "use": "bedroom",
+   "polygon": [
+    [
+     0.07,
+     0.03
+    ],
+    [
+     3.27,
+     0.03
+    ],
+    [
+     3.27,
+     5.85
+    ],
+    [
+     0.07,
+     5.85
+    ]
+   ],
+   "height": 2.65,
+   "reflectance": {
+    "ceiling": 0.7,
+    "wall": 0.5,
+    "floor": 0.2
+   },
+   "workplane_m": 0.75,
+   "target_lx": 100,
+   "mf": 0.8,
+   "luminaires": [
+    {
+     "code": "M5",
+     "type": "DL723",
+     "x": 1.26,
+     "y": 5.09,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "code": "M1",
+     "type": "DL723",
+     "x": 2.71,
+     "y": 4.97,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "code": "M4",
+     "type": "DL723",
+     "x": 1.26,
+     "y": 3.69,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "code": "M6",
+     "type": "DL723",
+     "x": 1.69,
+     "y": 3.03,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "code": "M2",
+     "type": "SPOT800",
+     "x": 2.33,
+     "y": 1.76,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "code": "M3",
+     "type": "DL723",
+     "x": 1.69,
+     "y": 0.5,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "furniture": [
+    {
+     "name": "Ngu chinh tu ao",
+     "x0": 0.09,
+     "y0": 4.7,
+     "x1": 0.69,
+     "y1": 5.83,
+     "h": 2.2
+    },
+    {
+     "name": "Ngu chinh tu thap",
+     "x0": 0.16,
+     "y0": 4.03,
+     "x1": 1.95,
+     "y1": 4.65,
+     "h": 0.9
+    },
+    {
+     "name": "Ngu chinh giuong doi",
+     "x0": 0.09,
+     "y0": 0.97,
+     "x1": 2.2,
+     "y1": 2.84,
+     "h": 0.55
+    },
+    {
+     "name": "Ngu chinh tab dau giuong 1",
+     "x0": 0.16,
+     "y0": 2.87,
+     "x1": 0.58,
+     "y1": 3.21,
+     "h": 0.5
+    },
+    {
+     "name": "Ngu chinh tab dau giuong 2",
+     "x0": 0.16,
+     "y0": 0.55,
+     "x1": 0.58,
+     "y1": 0.94,
+     "h": 0.5
+    },
+    {
+     "name": "Ngu chinh ke TV",
+     "x0": 2.81,
+     "y0": 1.23,
+     "x1": 3.2,
+     "y1": 2.76,
+     "h": 0.5
+    },
+    {
+     "name": "Ngu chinh ban trang diem",
+     "x0": 2.73,
+     "y0": 0.51,
+     "x1": 3.17,
+     "y1": 1.12,
+     "h": 0.75
+    },
+    {
+     "name": "Ngu chinh ghe trang diem",
+     "x0": 2.36,
+     "y0": 0.67,
+     "x1": 2.68,
+     "y1": 0.99,
+     "h": 0.45
+    }
+   ]
+  },
+  {
+   "id": "R8",
+   "name": "Lo gia",
+   "name_vn": "Lô-gia",
+   "use": "loggia",
+   "polygon": [
+    [
+     3.38,
+     0.03
+    ],
+    [
+     7.25,
+     0.03
+    ],
+    [
+     7.25,
+     1.32
+    ],
+    [
+     3.38,
+     1.32
+    ]
+   ],
+   "height": 2.65,
+   "reflectance": {
+    "ceiling": 0.7,
+    "wall": 0.5,
+    "floor": 0.2
+   },
+   "workplane_m": 0.0,
+   "target_lx": 75,
+   "mf": 0.7,
+   "luminaires": [
+    {
+     "code": "B",
+     "type": "B_BEGA",
+     "x": 6.9,
+     "y": 1.27,
+     "z": 2.0,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "code": "O1",
+     "type": "O1_BEGA",
+     "x": 5.32,
+     "y": 0.69,
+     "z": 2.65,
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "furniture": [
+    {
+     "name": "Lo gia chau cay",
+     "x0": 3.63,
+     "y0": 0.34,
+     "x1": 4.13,
+     "y1": 0.84,
+     "h": 0.8
+    },
+    {
+     "name": "Lo gia ban tron",
+     "x0": 4.45,
+     "y0": 0.31,
+     "x1": 5.05,
+     "y1": 0.91,
+     "h": 0.7
+    },
+    {
+     "name": "Lo gia tu thap",
+     "x0": 6.61,
+     "y0": 0.34,
+     "x1": 7.14,
+     "y1": 1.11,
+     "h": 0.8
+    }
+   ]
+  }
+ ],
+ "linear": [
+  {
+   "code": "H1",
+   "room": "R4",
+   "type_note": "LED hắt trần 3000K ~1010 lm/m (LEDVANCE LS PFM-1000/COB/930/5)",
+   "z": 2.52,
+   "note": "vẽ tay trong DIALux"
+  },
+  {
+   "code": "H2",
+   "room": "R7",
+   "type_note": "như H1",
+   "z": 2.52,
+   "note": "vẽ tay"
+  },
+  {
+   "code": "H3",
+   "room": "R6",
+   "type_note": "như H1",
+   "z": 2.52,
+   "note": "vẽ tay"
+  }
+ ],
+ "notes": [
+  "Hành lang nhỏ trước WC2 (X 6,62-7,78; Y 6,53-7,74) chưa vẽ thành phòng.",
+  "Bếp cần thêm mặt tính bằng tay trong DIALux (STF không mang mặt tính), vùng sát tường khác 0.",
+  "Quang thông/mã hàng là bản đã tải thật trên máy cho vòng 2 (20/12/2026). Skim cỡ 3 ở 3000K tối đa khoảng 996 lm, nên bếp phải lên cỡ 5.",
+  "Kết quả DIALux bản 2 (20/12/2026, mọi phòng tính ở 0,85 m, bật hết 31 đèn, 30.233 lm, 396,7 W): xem ket_qua_dialux_ban2.csv. Bản 2 bếp không có kết quả (đã sửa ở bản 3).",
+  "Đèn thả PH5 nhập vào DIALux bản 2 ở cao 1,65 m thay vì 1,9 m đã đặt cho lần chạy; cao độ nên dùng là khoảng 1,45 m (z trong file này): kiểm tra lại cao độ đáy chao trong DIALux.",
+  "U0 phòng ngủ gần 0 vì tủ áo che mặt tính; đọc U0 sau khi bỏ vùng nội thất khỏi mặt tính.",
+  "Bản 3 (DIALux 14.1, 20/12/2026, can_ho_V12_ban3.evo/.pdf 107 trang): bếp có kết quả 209 lx (Emin 0, Emax 435, U0 0) khi vùng sát tường 0,01 m (vùng 0 làm DIALux bỏ bếp khỏi phép tính); 7 phòng còn lại như bản 2. Xem ket_qua_dialux_ban3.csv.",
+  "Khi đặt vùng sát tường 0,5 m cho cả 8 phòng, bếp vẫn được tính, khoảng 302 lx (số tạm, chưa xuất PDF). Việc bỏ nội thất khỏi mặt tính làm dở thì máy dừng vì hết hạn mức."
+ ]
+}

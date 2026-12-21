@@ -1,0 +1,9 @@
+room_id,room_name,em_lx,emin_lx,u0,calc_height_m,power_w
+R1,San phoi,201,32.2,0.16,0.85,
+R3,WC1,341,88.7,0.26,0.85,
+R4,Khach + an,220,24.2,0.11,0.85,
+R5,WC2,368,125.1,0.34,0.85,
+R6,Ngu 2,164,0.2,0.001,0.85,
+R7,Ngu chinh,148,0.1,0.001,0.85,
+R8,Lo gia,233,18.6,0.08,0.85,
+R2,Bep + loi vao,,,,,
